@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+*.env
+
+# Logs
+logs/
+*.log
+
+# Scraped HTML (intermediate files, not useful to commit)
+html_pages/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db

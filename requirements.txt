@@ -1,0 +1,10 @@
+beautifulsoup4
+pandas
+pytz
+selenium
+webdriver-manager
+fake-useragent
+selenium-stealth
+numpy
+scipy
+python-dotenv
